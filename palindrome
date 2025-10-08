@@ -1,0 +1,15 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner a=new Scanner(System.in);
+        int num=a.nextInt();
+        int sum=0;
+        int ans=sum;
+        while(num>0){
+            int m=num%10;
+            sum =sum*10+m;
+            num=num/10;
+        }
+        System.out.print((sum==ans)?"palindrome":"not");
+    }
+}
